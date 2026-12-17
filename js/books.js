@@ -21,7 +21,7 @@ const booksData = {
    "corrige": {
         url: "./sources/Corige.pdf",
         cover: "./couverture/cover-corrige.jpg",
-        title: "Corrigé DS TS 11 2027",
+        title: "Corrigé DS Nov 2027",
         desc: "Fiche de correction DS novembre 2027.",
         price: "0 Ar"
     }
