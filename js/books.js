@@ -19,8 +19,8 @@ const booksData = {
         price: "20 000 Ar"
     },
    "corrige": {
-        url: "./sources/corige.pdf",
-        cover: "./couverture/cover-resume.jpg",
+        url: "./sources/Corige.pdf",
+        cover: "./couverture/cover-corrige.jpg",
         title: "Corrigé DS TS 11 2027",
         desc: "Fiche de correction DS novembre 2027.",
         price: "0 Ar"
