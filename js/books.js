@@ -18,6 +18,14 @@ const booksData = {
         desc: "Fiches de synthèse et résumés de cours essentiels pour maîtriser toutes les notions clés.",
         price: "20 000 Ar"
     }
+
+   "Corrigé": {
+        url: "./sources/corige.pdf",
+        cover: "./couverture/cover-resume.jpg",
+        title: "Corrigé DS TS 11 2027",
+        desc: "Fiche de correction DS novembre 2027.",
+        price: "0 Ar"
+    }
     // Raha hanampy boky fahatelo dia apetrao eto fotsiny:
     // ,
     // "chimie": {
