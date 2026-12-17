@@ -17,9 +17,8 @@ const booksData = {
         title: "Résumé TS 2027",
         desc: "Fiches de synthèse et résumés de cours essentiels pour maîtriser toutes les notions clés.",
         price: "20 000 Ar"
-    }
-
-   "Corrigé": {
+    },
+   "corrige": {
         url: "./sources/corige.pdf",
         cover: "./couverture/cover-resume.jpg",
         title: "Corrigé DS TS 11 2027",
